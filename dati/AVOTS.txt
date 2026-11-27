@@ -1,0 +1,8 @@
+Datu avots: CSDD uzskaitē esošie transportlīdzekļi, automobiļi uz 24.02.2025.
+Resursa lapa: https://data.gov.lv/dati/dataset/transportlidzeklu-registracijas/resource/96ca9430-f4df-4d2a-b17b-ba865d8a5b54
+Lejupielādes saite: https://data.gov.lv/dati/datastore/dump/96ca9430-f4df-4d2a-b17b-ba865d8a5b54
+Lejupielādes datums: 27.11.2026.
+Licence: CC0 1.0
+CSV SHA-256: 750539934d4f029e6c4cb2640b5c374940e770815196bf12ec7328bfc4685969
+
+Resursa oriģinālā lejupielādes saite atgrieza HTTP 403. Mapē ir nemainīts Latvijas Atvērto datu portāla CSV eksports no tā paša resursa.
